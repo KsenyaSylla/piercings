@@ -1,0 +1,18 @@
+[09-Oct-2020 13:23:29 Europe/Moscow] PHP Warning:  require_once(php/db.php): failed to open stream: No such file or directory in /home/n/natoire/natoire.ru/public_html/router.php on line 4
+[09-Oct-2020 13:23:29 Europe/Moscow] PHP Fatal error:  require_once(): Failed opening required 'php/db.php' (include_path='.:/usr/share/php') in /home/n/natoire/natoire.ru/public_html/router.php on line 4
+[09-Oct-2020 13:23:29 Europe/Moscow] PHP Warning:  require_once(php/db.php): failed to open stream: No such file or directory in /home/n/natoire/natoire.ru/public_html/router.php on line 4
+[09-Oct-2020 13:23:29 Europe/Moscow] PHP Fatal error:  require_once(): Failed opening required 'php/db.php' (include_path='.:/usr/share/php') in /home/n/natoire/natoire.ru/public_html/router.php on line 4
+[09-Oct-2020 14:18:07 Europe/Moscow] PHP Warning:  require_once(php/db.php): failed to open stream: No such file or directory in /home/n/natoire/natoire.ru/public_html/router.php on line 4
+[09-Oct-2020 14:18:07 Europe/Moscow] PHP Fatal error:  require_once(): Failed opening required 'php/db.php' (include_path='.:/usr/share/php') in /home/n/natoire/natoire.ru/public_html/router.php on line 4
+[09-Oct-2020 14:18:08 Europe/Moscow] PHP Warning:  require_once(php/db.php): failed to open stream: No such file or directory in /home/n/natoire/natoire.ru/public_html/router.php on line 4
+[09-Oct-2020 14:18:08 Europe/Moscow] PHP Fatal error:  require_once(): Failed opening required 'php/db.php' (include_path='.:/usr/share/php') in /home/n/natoire/natoire.ru/public_html/router.php on line 4
+[09-Oct-2020 14:18:08 Europe/Moscow] PHP Warning:  require_once(php/db.php): failed to open stream: No such file or directory in /home/n/natoire/natoire.ru/public_html/router.php on line 4
+[09-Oct-2020 14:18:08 Europe/Moscow] PHP Fatal error:  require_once(): Failed opening required 'php/db.php' (include_path='.:/usr/share/php') in /home/n/natoire/natoire.ru/public_html/router.php on line 4
+[09-Oct-2020 14:18:08 Europe/Moscow] PHP Warning:  require_once(php/db.php): failed to open stream: No such file or directory in /home/n/natoire/natoire.ru/public_html/router.php on line 4
+[09-Oct-2020 14:18:08 Europe/Moscow] PHP Fatal error:  require_once(): Failed opening required 'php/db.php' (include_path='.:/usr/share/php') in /home/n/natoire/natoire.ru/public_html/router.php on line 4
+[09-Oct-2020 17:59:29 Europe/Moscow] PHP Warning:  require_once(php/db.php): failed to open stream: No such file or directory in /home/n/natoire/natoire.ru/public_html/router.php on line 4
+[09-Oct-2020 17:59:29 Europe/Moscow] PHP Fatal error:  require_once(): Failed opening required 'php/db.php' (include_path='.:/usr/share/php') in /home/n/natoire/natoire.ru/public_html/router.php on line 4
+[09-Oct-2020 20:11:02 Europe/Moscow] PHP Warning:  require_once(php/classes/User.php): failed to open stream: No such file or directory in /home/n/natoire/natoire.ru/public_html/router.php on line 5
+[09-Oct-2020 20:11:02 Europe/Moscow] PHP Fatal error:  require_once(): Failed opening required 'php/classes/User.php' (include_path='.:/usr/share/php') in /home/n/natoire/natoire.ru/public_html/router.php on line 5
+[09-Oct-2020 20:11:06 Europe/Moscow] PHP Warning:  require_once(php/classes/User.php): failed to open stream: No such file or directory in /home/n/natoire/natoire.ru/public_html/router.php on line 5
+[09-Oct-2020 20:11:06 Europe/Moscow] PHP Fatal error:  require_once(): Failed opening required 'php/classes/User.php' (include_path='.:/usr/share/php') in /home/n/natoire/natoire.ru/public_html/router.php on line 5
